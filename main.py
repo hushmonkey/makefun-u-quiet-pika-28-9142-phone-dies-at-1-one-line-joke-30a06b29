@@ -10,7 +10,7 @@ def joke_ok(text):
 
 def main():
     if not joke_ok(JOKE):
-        raise SystemExit("joke text failed the 1-140 single-line gate")
+        raise SystemExit("entry text failed the 1-140 gate")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
